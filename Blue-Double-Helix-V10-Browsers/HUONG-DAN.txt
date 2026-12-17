@@ -1,0 +1,78 @@
+﻿BLUE DOUBLE HELIX V10  •  TIỆN ÍCH MÁY TÍNH
+
+BẮT ĐẦU VỚI CHROME, EDGE HOẶC CỐC CỐC
+
+1. Giải nén ZIP vào nơi bạn muốn giữ lâu dài, chẳng hạn D:\TienIch\Helix.
+   Mở thư mục Blue-Helix-V10. Bạn sẽ thấy manifest.json, popup.html và thư mục icons.
+2. Mở trình duyệt muốn cài, dán địa chỉ tương ứng vào thanh địa chỉ rồi nhấn Enter.
+
+   Google Chrome     chrome://extensions/
+   Microsoft Edge    edge://extensions/
+   Cốc Cốc           coccoc://extensions/
+
+   Bạn cũng có thể mở mục Quản lý tiện ích trong menu trình duyệt.
+3. Bật “Chế độ dành cho nhà phát triển” (Developer mode).
+4. Bấm “Tải tiện ích đã giải nén” (Load unpacked). Chọn đúng thư mục
+   Blue-Helix-V10 chứa manifest.json, rồi bấm Chọn thư mục (Select Folder).
+   Nếu không thấy manifest.json trong hộp chọn thư mục thì vẫn bình thường.
+   Trình duyệt chỉ hiện thư mục trong hộp này.
+5. Mở một trang web HTTP hoặc HTTPS, hoặc nhấn Ctrl + R ở tab đã mở.
+   Rê chuột trên trang để xem hai dải xanh. Không thử trên trang quản lý tiện ích.
+6. Mở biểu tượng mảnh ghép và ghim Blue Double Helix V10. Bấm biểu tượng
+   xoắn kép để bật/tắt hoặc đổi thông số. Mỗi trình duyệt lưu riêng cài đặt.
+   Có thể dùng chung thư mục đã giải nén, nhưng phải nạp một lần ở từng trình duyệt.
+   Tiếp tục giữ thư mục tại chỗ sau khi cài.
+
+Không cần XAMPP, PHP hay quyền quản trị Windows. Không có file .bat để chạy.
+Một số trình duyệt Chromium khác cũng có mục Load unpacked. Có thể thử cùng thư mục
+Blue-Helix-V10 nếu trình duyệt đó hỗ trợ Manifest V3 và cho phép nạp tiện ích cục bộ.
+
+ĐIỀU CHỈNH
+
+• Bật/tắt bằng công tắc trên cùng. Thay đổi được áp dụng cho các tab đã nạp tiện ích.
+• Độ rộng thân mặc định 12 px. Chiều dài tối đa 550 px. Hai đầu cách nhau 5 px.
+• Hai sợi xanh lệch pha 180°, tối đa 300 điểm. Vệt ngắn hơn nếu bạn di chuyển chậm.
+• “Đặt lại thông số” khôi phục ba giá trị trên và giữ nguyên trạng thái bật/tắt.
+• Khi dừng chuột, vệt mờ dần trong khoảng 1,8 giây. Tiện ích không theo dõi thao tác cảm ứng.
+• Gỡ bằng nút Xóa / Remove trong trang quản lý tiện ích.
+
+NẾU CHƯA THẤY HIỆU ỨNG
+
+• Thử tải lại một trang web thông thường và kiểm tra quyền truy cập trang của tiện ích.
+  Các trang cài đặt, trang nội bộ, cửa hàng tiện ích và một số nội dung được bảo vệ có thể chặn tiện ích.
+  V10 chỉ chạy trên trang chính HTTP/HTTPS. Tệp file://, một số khung nhúng, cửa sổ
+  toàn màn hình và trang tab mới của trình duyệt có thể không hiện vệt.
+• Máy cần có chuột hoặc bàn di chuột. Nếu hệ điều hành yêu cầu giảm chuyển động,
+  tiện ích sẽ tự tạm dừng và báo trong bảng điều khiển.
+• Nếu trang đang chạy bản XAMPP V10, tiện ích nhường cho bản có sẵn để tránh vẽ hai lần.
+  Công tắc ở trình duyệt chỉ điều khiển hiệu ứng do tiện ích tạo.
+• Nếu trang báo không tìm thấy tệp kê khai (manifest), hãy chọn lại thư mục Blue-Helix-V10.
+  Khi trình duyệt do trường học hoặc cơ quan quản lý chặn chế độ nhà phát triển, hãy liên hệ quản trị viên.
+
+CÁC LỰA CHỌN KHÁC
+
+Firefox máy tính từ 140, nạp tạm thời
+  Mở about:debugging#/runtime/this-firefox, chọn Load Temporary Add-on…
+  rồi chọn tệp Firefox-V10/manifest.json. Cần nạp lại sau khi khởi động lại Firefox.
+  Bản này chưa ký và chưa phát hành trên kho tiện ích.
+
+Trình duyệt khác có trình quản lý userscript tương thích
+  Chỉ dùng nếu không cài tiện ích ở trên. Mở trình quản lý userscript, nhập
+  Khac/Blue-Helix-V10.user.js hoặc tạo script mới, dán toàn bộ nội dung tệp rồi lưu.
+  Bản này dùng thông số mặc định, không có bảng điều khiển. Bật/tắt trong trình quản lý.
+  Không cài hai bản cùng lúc. Khả năng chạy phụ thuộc trình duyệt và trình quản lý.
+  Gói này không phải ứng dụng Safari hay gói cài trên điện thoại.
+
+QUYỀN VÀ DỮ LIỆU
+
+Trình duyệt có thể thông báo quyền đọc và thay đổi trang vì mã vẽ chạy trên trang HTTP/HTTPS.
+Tiện ích dùng tọa độ chuột tạm thời để vẽ, không ghi lịch sử di chuyển. Chỉ công tắc
+và ba thông số được lưu trong kho cục bộ của tiện ích. Mã không gửi dữ liệu ra máy chủ,
+không yêu cầu quyền đọc lịch sử, cookie hoặc mật khẩu và không tải thư viện từ xa.
+Chỉ bạn thấy hiệu ứng trong trình duyệt đã cài. Website và người dùng khác không bị thay đổi.
+
+Tài liệu
+https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world
+https://learn.microsoft.com/microsoft-edge/extensions-chromium/getting-started/extension-sideloading
+https://support.coccoc.com/desktop/huong-dan-tai-video-audio
+https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Your_first_WebExtension

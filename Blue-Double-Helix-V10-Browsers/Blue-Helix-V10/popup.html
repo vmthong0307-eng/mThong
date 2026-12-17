@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blue Double Helix V10</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="settings.js" defer></script>
+  <script src="trail.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="icons/48.png" width="38" height="38" alt="">
+      <div class="name">
+        <h1>Blue Double Helix</h1>
+        <p id="status" aria-live="polite">Đang đọc cài đặt…</p>
+      </div>
+      <label class="switch">
+        <input type="checkbox" role="switch" aria-label="Bật hiệu ứng chuột trên các trang web" id="enabled" disabled>
+        <span></span>
+      </label>
+    </header>
+    <div class="preview">
+      <canvas id="sample" aria-label="Xem trước hai dải xoắn màu xanh"></canvas>
+    </div>
+    <section aria-label="Thông số hiệu ứng">
+      <div class="setting">
+        <label for="width">Độ rộng thân</label><output for="width" id="widthValue"></output>
+        <input id="width" type="range" min="6" max="24" step="1" disabled>
+      </div>
+      <div class="setting">
+        <label for="length">Chiều dài</label><output for="length" id="lengthValue"></output>
+        <input id="length" type="range" min="150" max="800" step="25" disabled>
+      </div>
+      <div class="setting">
+        <label for="gap">Khoảng cách hai đầu</label><output for="gap" id="gapValue"></output>
+        <input id="gap" type="range" min="1" max="10" step="1" disabled>
+      </div>
+    </section>
+    <footer>
+      <span id="notice" role="status">V10</span>
+      <button id="reset" type="button" disabled>Đặt lại thông số</button>
+    </footer>
+  </main>
+</body>
+</html>
