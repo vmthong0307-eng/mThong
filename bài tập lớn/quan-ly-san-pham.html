@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quản lý sản phẩm · Code lỏ tranh tày</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/product-pages.css">
+  <link rel="stylesheet" href="assets/css/pointer-effects.css?v=2">
+  <script src="main.js?v=chi-tiet-2" defer></script>
+  <script src="assets/js/pointer-effects.js?v=2" defer></script>
+</head>
+<body data-page="admin-product">
+  <header class="store-header">
+    <div class="container editor-header">
+      <a class="brand" href="quan-ly.html#san-pham"><span class="brand-icon"><i data-icon="bolt"></i></span>Code lỏ tranh tày</a>
+      <a class="back-link" href="quan-ly.html#san-pham"><i data-icon="back"></i> Về danh sách sản phẩm</a>
+    </div>
+  </header>
+  <main class="inner-page">
+    <div class="container editor-container">
+      <h1 id="editor-title">Quản lý sản phẩm</h1>
+      <p class="empty" id="editor-state" role="status">Đang tải thông tin…</p>
+      <p id="editor-saved" class="editor-saved" role="status" hidden>Đã lưu sản phẩm.</p>
+      <form class="shop-form product-editor" id="product-form" hidden>
+        <section class="panel product-info">
+          <h2>Sản phẩm và giá bán</h2>
+          <div class="form-grid">
+            <label>SKU<input name="sku" required maxlength="40"></label>
+            <label>Tên sản phẩm<input name="name" required maxlength="160"></label>
+            <label>Hãng<input name="brand" required maxlength="100"></label>
+            <label>Danh mục<select name="category" required></select></label>
+            <label>Giá bán (đ)<input name="price" type="number" min="1" max="2000000000" required></label>
+            <label>Giá cũ (đ)<input name="old_price" type="number" min="1" max="2000000000"></label>
+            <label>Tồn kho<input name="stock" type="number" min="0" max="1000000" required></label>
+            <label>Nhãn<input name="badge" maxlength="30" placeholder="Ví dụ Bán chạy"></label>
+          </div>
+          <label class="editor-field">Đường dẫn ảnh<input name="image" maxlength="255" placeholder="assets/ten-anh.webp" aria-describedby="image-guide"></label>
+          <p class="editor-help" id="image-guide">Đặt ảnh trong thư mục assets. Hỗ trợ WebP, PNG, JPG và JFIF.</p>
+          <img id="editor-image" class="editor-image" alt="Xem trước ảnh sản phẩm" hidden>
+          <label class="checkbox-label editor-field"><input type="checkbox" name="active" value="1"> Hiển thị tại cửa hàng</label>
+        </section>
+        <section class="panel product-info">
+          <h2>Thông tin máy</h2>
+          <label>Mô tả sản phẩm<textarea name="description" maxlength="3000" rows="5" placeholder="Giới thiệu máy, phiên bản, tình trạng và bảo hành nếu có"></textarea></label>
+        </section>
+        <section class="panel product-info">
+          <h2>Cấu hình và thông số kỹ thuật</h2>
+          <p class="editor-help">Nhập mỗi thông số một dòng. Bạn có thể thêm hoặc bỏ dòng theo từng sản phẩm.</p>
+          <datalist id="spec-labels"></datalist>
+          <div id="specification-rows"></div>
+          <button type="button" class="button product-outline editor-field" id="add-specification">Thêm thông số</button>
+        </section>
+        <p class="form-message" role="alert"></p>
+        <div class="editor-actions">
+          <button class="button button-purple" type="submit">Lưu sản phẩm</button>
+          <a class="button product-outline" id="preview-product" hidden>Xem trang khách hàng</a>
+        </div>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

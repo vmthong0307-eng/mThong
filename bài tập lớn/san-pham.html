@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Code lỏ tranh tày · Chi tiết sản phẩm</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/product-pages.css">
+  <link rel="stylesheet" href="assets/css/pointer-effects.css?v=2">
+  <script src="main.js?v=chi-tiet-2" defer></script>
+  <script src="assets/js/pointer-effects.js?v=2" defer></script>
+</head>
+<body data-page="product">
+  <div class="shipping"><i data-icon="truck"></i> Miễn phí giao hàng cho đơn từ 1.000.000 đ</div>
+  <header class="store-header">
+    <div class="container header-grid">
+      <a class="brand" href="index.html"><span class="brand-icon"><i data-icon="bolt"></i></span>Code lỏ tranh tày</a>
+      <nav class="store-nav" aria-label="Cửa hàng">
+        <a href="index.html">Trang chủ</a>
+        <a href="index.html#san-pham">Sản phẩm</a>
+        <a href="index.html?khuyen-mai=1#san-pham">Khuyến mãi</a>
+        <a href="ho-tro.html">Hỗ trợ</a>
+      </nav>
+      <form class="search" role="search" id="search-form" action="index.html#san-pham" method="get">
+        <i data-icon="search"></i><input type="search" name="q" id="search" placeholder="Tìm sản phẩm, thương hiệu..." aria-label="Tìm sản phẩm, thương hiệu">
+      </form>
+      <div class="header-actions">
+        <a href="dang-nhap.html" class="icon-button" id="account-link" aria-label="Tài khoản"><i data-icon="user"></i></a>
+        <a href="gio-hang.html" class="cart-button"><i data-icon="bag"></i> Giỏ hàng <span id="cart-count" class="cart-count" hidden></span></a>
+      </div>
+    </div>
+  </header>
+  <main class="inner-page">
+    <div class="container">
+      <a class="back-link" href="index.html#san-pham"><i data-icon="back"></i> Về danh sách sản phẩm</a>
+      <p class="empty" id="product-state" role="status">Đang tải chi tiết sản phẩm…</p>
+      <article id="product-detail" hidden></article>
+      <p id="store-status" class="product-feedback" role="status"></p>
+    </div>
+  </main>
+  <footer class="store-footer">
+    <div class="container footer-grid">
+      <a class="brand" href="index.html"><span class="brand-icon lime"><i data-icon="bolt"></i></span>Code lỏ tranh tày</a>
+      <small>Thiết bị chính hãng cho cuộc sống số.</small><small>© 2026 Code lỏ tranh tày</small>
+    </div>
+  </footer>
+  <dialog id="store-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-heading"><h2 id="dialog-title"></h2><button class="icon-button" type="button" data-close aria-label="Đóng"><i data-icon="close"></i></button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>

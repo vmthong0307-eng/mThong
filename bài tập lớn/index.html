@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Code lỏ tranh tày · Cửa hàng</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="assets/css/pointer-effects.css?v=2">
+  <script src="main.js?v=chi-tiet-2" defer></script>
+  <script src="assets/js/pointer-effects.js?v=2" defer></script>
+</head>
+<body data-page="store">
+  <div class="shipping"><i data-icon="truck"></i> Miễn phí giao hàng cho đơn từ 1.000.000 đ</div>
+  <header class="store-header">
+    <div class="container header-grid">
+      <a class="brand" href="index.html"><span class="brand-icon"><i data-icon="bolt"></i></span>Code lỏ tranh tày</a>
+      <nav class="store-nav" aria-label="Cửa hàng">
+        <a href="index.html" aria-current="page">Trang chủ</a>
+        <a href="#san-pham" id="all-products">Sản phẩm</a>
+        <a href="#san-pham" id="offers">Khuyến mãi</a>
+        <a href="ho-tro.html">Hỗ trợ</a>
+      </nav>
+      <form class="search" role="search" id="search-form">
+        <i data-icon="search"></i><input type="search" name="q" id="search" placeholder="Tìm sản phẩm, thương hiệu..." aria-label="Tìm sản phẩm, thương hiệu">
+      </form>
+      <div class="header-actions">
+        <a href="dang-nhap.html" class="icon-button" id="account-link" aria-label="Tài khoản"><i data-icon="user"></i></a>
+        <a href="gio-hang.html" class="cart-button"><i data-icon="bag"></i> Giỏ hàng <span id="cart-count" class="cart-count" hidden></span></a>
+      </div>
+    </div>
+  </header>
+  <main class="container">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <span class="collection">BỘ SƯU TẬP MỚI</span>
+        <h1 id="hero-title">Công nghệ mới.<br>Trải nghiệm khác biệt.</h1>
+        <p>Khám phá thiết bị chính hãng cho công việc,<br class="desktop-break"> giải trí và mọi khoảnh khắc mỗi ngày.</p>
+        <a class="button button-lime" href="#san-pham">Khám phá ngay <i data-icon="arrow"></i></a>
+      </div>
+    </section>
+
+    <section class="store-section" aria-labelledby="category-title">
+      <p class="eyebrow">Tìm theo nhu cầu</p>
+      <h2 id="category-title">Danh mục sản phẩm</h2>
+      <div class="categories" aria-label="Lọc theo danh mục">
+        <button type="button" data-category="Điện thoại" aria-pressed="false"><span class="soft-icon"><i data-icon="phone"></i></span>Điện thoại</button>
+        <button type="button" data-category="Laptop" aria-pressed="false"><span class="soft-icon"><i data-icon="laptop"></i></span>Laptop</button>
+        <button type="button" data-category="Âm thanh" aria-pressed="false"><span class="soft-icon"><i data-icon="headphones"></i></span>Âm thanh</button>
+        <button type="button" data-category="Đồng hồ" aria-pressed="false"><span class="soft-icon"><i data-icon="watch"></i></span>Đồng hồ</button>
+        <button type="button" data-category="Phụ kiện" aria-pressed="false"><span class="soft-icon"><i data-icon="plug"></i></span>Phụ kiện</button>
+      </div>
+    </section>
+
+    <section class="store-section featured" id="san-pham" aria-labelledby="products-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Sản phẩm công nghệ</p><h2 id="products-title">Sản phẩm nổi bật</h2></div>
+        <div class="product-filters" aria-label="Bộ lọc sản phẩm">
+          <select id="price-range" aria-label="Lọc theo khoảng giá">
+            <option value="">Tất cả mức giá</option>
+            <option value="0-5000000">Dưới 5 triệu</option>
+            <option value="5000000-15000000">5 – 15 triệu</option>
+            <option value="15000000-25000000">15 – 25 triệu</option>
+            <option value="25000000-9999999999">Trên 25 triệu</option>
+          </select>
+          <select id="price-sort" aria-label="Sắp xếp theo giá">
+            <option value="default">Sắp xếp mặc định</option>
+            <option value="asc">Giá thấp đến cao</option>
+            <option value="desc">Giá cao đến thấp</option>
+          </select>
+          <button type="button" class="text-button" id="show-all">Xem tất cả <i data-icon="arrow"></i></button>
+        </div>
+      </div>
+      <div class="products" id="products"></div>
+      <p class="empty" id="empty-products" hidden>Không tìm thấy sản phẩm phù hợp.</p>
+      <p class="visually-hidden" id="store-status" role="status"></p>
+    </section>
+  </main>
+  <section class="service-strip" aria-label="Dịch vụ của Code lỏ tranh tày">
+    <div class="container services">
+      <div><i data-icon="shield"></i><span><strong>Chính hãng 100%</strong><small>Bảo hành theo hãng</small></span></div>
+      <div><i data-icon="truck"></i><span><strong>Giao hàng nhanh</strong><small>Miễn phí từ 1.000.000 đ</small></span></div>
+      <a href="ho-tro.html" class="service-support"><i data-icon="headphones"></i><span><strong>Hỗ trợ khách hàng</strong><small>Tra cứu và gửi yêu cầu hỗ trợ</small></span></a>
+    </div>
+  </section>
+  <footer class="store-footer">
+    <div class="container footer-grid">
+      <a class="brand" href="index.html"><span class="brand-icon lime"><i data-icon="bolt"></i></span>Code lỏ tranh tày</a>
+      <small>Thiết bị chính hãng cho cuộc sống số.</small><small>© 2026 Code lỏ tranh tày · <a href="quan-ly.html">Quản lý</a></small>
+    </div>
+  </footer>
+  <dialog id="store-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-heading"><h2 id="dialog-title"></h2><button class="icon-button" type="button" data-close aria-label="Đóng"><i data-icon="close"></i></button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
